@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" color="#a19aff" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Dark README versions of the source icons. Leave 8 units between views so the taller heading line boxes cannot show adjacent icons. -->
+  <view id="search" viewBox="0 0 24 24"/>
+  <g transform="translate(0 0)"><circle cx="10.5" cy="10.5" r="7.5" /><path d="M16 16l5 5" /></g>
+  <view id="download" viewBox="0 32 24 24"/>
+  <g transform="translate(0 32)"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3q0 3 3 3h10q3 0 3-3v-3" /></g>
+  <view id="orbit" viewBox="0 64 24 24"/>
+  <g transform="translate(0 64)"><circle cx="12" cy="12" r="7" /><path d="M6 8C-4 17 6 22 19 11q5-6 0-6" /><circle cx="20" cy="5" r="1.6" fill="currentColor" stroke="none" /></g>
+  <view id="layers" viewBox="0 96 24 24"/>
+  <g transform="translate(0 96)"><path d="M12 2 2 7l10 5 10-5ZM2 12l10 5 10-5M2 17l10 5 10-5" /></g>
+  <view id="sliders" viewBox="0 128 24 24"/>
+  <g transform="translate(0 128)"><path d="M3 7h3m5 0h10M3 17h10m5 0h3" /><circle cx="8.5" cy="7" r="2.5" /><circle cx="15.5" cy="17" r="2.5" /></g>
+  <view id="code" viewBox="0 160 24 24"/>
+  <g transform="translate(0 160)"><path d="M7 6l-5 6 5 6m10-12 5 6-5 6M14 4l-4 16" /></g>
+  <view id="pen-tool" viewBox="0 192 24 24"/>
+  <g transform="translate(0 192)"><path d="M3 21l3-15 9-3 6 6-3 9zM10 5l9 9M3 21l7-7" /><circle cx="11.5" cy="12.5" r="2" /></g>
+  <view id="braces" viewBox="0 224 24 24"/>
+  <g transform="translate(0 224)"><path d="M9 3Q6 3 6 6v3q0 3-3 3 3 0 3 3v3q0 3 3 3M15 3q3 0 3 3v3q0 3 3 3-3 0-3 3v3q0 3-3 3" /></g>
+  <view id="sun" viewBox="0 256 24 24"/>
+  <g transform="translate(0 256)"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></g>
+  <view id="git-pull-request" viewBox="0 288 24 24"/>
+  <g transform="translate(0 288)"><circle cx="6" cy="5" r="2.5" /><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="19" r="2.5" /><path d="M6 7.5v9M18 16V8q0-3-3-3h-3m3-3-3 3 3 3" /></g>
+</svg>

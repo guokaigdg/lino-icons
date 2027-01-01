@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-labelledby="title desc">
+  <title id="title">Lino Icons</title>
+  <desc id="desc">Open-source line icons for React, Vue, Web Components and SVG. Layers, pen tool and command on a 24 × 24 drawing grid.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".25">
+      <stop offset=".33" stop-color="#f8f9fc"/>
+      <stop offset="1" stop-color="#eeeefe"/>
+    </linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 12V0H12" fill="none" stroke="#777bb5" stroke-width="1.5" opacity=".17"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".25" stop-color="white"/>
+      <stop offset=".83" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity=".3"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="336" rx="24"/></clipPath>
+    <mask id="drawing"><rect x="-408" y="-288" width="816" height="576" fill="url(#fade)"/></mask>
+    <g id="guides" fill="none" stroke="#777bb5" stroke-opacity=".3">
+      <rect width="144" height="144"/>
+      <circle cx="72" cy="72" r="72"/>
+      <path d="M0 0l144 144M0 144 144 0"/>
+    </g>
+    <rect id="handle" x="-4" y="-4" width="8" height="8" fill="white" stroke="#5551ed" stroke-width="1.5"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="336" fill="url(#paper)"/>
+    <g transform="translate(72 106) scale(1.82)" fill="#5551ed">
+      <rect x="1" y="3" width="14" height="14" rx="4"/>
+      <rect x="21" y="2" width="13" height="13" rx="3.5" transform="rotate(36 27.5 8.5)"/>
+      <circle cx="8" cy="28" r="7"/>
+      <path d="M19 21h5a9 9 0 0 1 9 9v5h-5a9 9 0 0 1-9-9z"/>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <text x="155" y="167" font-weight="720" font-size="80" letter-spacing="-4" fill="#14151c">Lino Icons</text>
+      <text x="76" y="226" font-size="23" font-weight="480" fill="#626573">React · Vue · Web Components · SVG</text>
+    </g>
+
+    <g transform="translate(852 168) rotate(-9)">
+      <rect x="-408" y="-288" width="816" height="576" fill="url(#grid)" mask="url(#drawing)"/>
+      <use xlink:href="#guides" x="-276" y="-72"/>
+      <use xlink:href="#guides" x="-72" y="-72"/>
+      <use xlink:href="#guides" x="132" y="-72"/>
+      <rect x="-72" y="-72" width="144" height="144" fill="#5551ed" fill-opacity=".05" stroke="#5551ed" stroke-width="1.5"/>
+      <g fill="none" stroke="#14151c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(-276 -72) scale(6)">
+          <path d="M12 2 2 7l10 5 10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/>
+        </g>
+        <g transform="translate(-72 -72) scale(6)" stroke="#5551ed">
+          <path d="M3 21l3-15 9-3 6 6-3 9zM10 5l9 9M3 21l7-7"/>
+          <circle cx="11.5" cy="12.5" r="2"/>
+        </g>
+        <g transform="translate(132 -72) scale(6)">
+          <path d="M8 8H5.5A2.5 2.5 0 1 1 8 5.5v13A2.5 2.5 0 1 1 5.5 16h13a2.5 2.5 0 1 1-2.5 2.5v-13A2.5 2.5 0 1 1 18.5 8Z"/>
+        </g>
+      </g>
+      <use xlink:href="#handle" x="-72" y="-72"/>
+      <use xlink:href="#handle" x="72" y="-72"/>
+      <use xlink:href="#handle" x="-72" y="72"/>
+      <use xlink:href="#handle" x="72" y="72"/>
+      <rect x="-37" y="85" width="74" height="24" rx="4" fill="#5551ed"/>
+      <text y="102" text-anchor="middle" font-family="ui-monospace, monospace" fill="white" font-weight="600" font-size="13">24 × 24</text>
+      <path transform="translate(71 55) rotate(9)" d="M3 3l29 17-13 3-7 12Z" fill="#17171e" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lino Icons · 开源线性图标库</title>
+    <meta name="description" content="Explore Lino Icons, an open-source collection of rounded line icons for React, Vue and the web. Customize and download SVGs." />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <style>
+      /* STYLES */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a href="#" class="brand">
+          <img src="./mark.svg" width="32" height="32" alt="" />
+          Lino Icons
+        </a>
+        <nav id="links">
+          <button id="browse" data-i="图标库|Icons"></button>
+          <button id="guide" data-i="使用指南|Guide"></button>
+          <button id="design" data-i="设计规范|Design"></button>
+          <a id="about-link" href="#about" data-i="关于 Lino|About Lino"></a>
+        </nav>
+        <button id="quick-search"><i data-icon="search"></i><span data-i="搜索图标|Search icons"></span><kbd>/</kbd></button>
+        <div class="actions">
+          <button id="favorites" data-key="favorites">
+            <i data-icon="heart"></i><span data-i="我的收藏|Favorites"></span><b hidden></b>
+          </button>
+          <button id="lang"><i data-icon="globe"></i><span></span></button>
+          <div id="themes" role="group">
+            <button data-theme="light"><i data-icon="sun"></i></button>
+            <button data-theme="dark"><i data-icon="moon"></i></button>
+            <button data-theme="system"><i data-icon="monitor"></i></button>
+          </div>
+          <button id="menu" aria-controls="links" aria-expanded="false"><i data-icon="menu"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="gallery">
+      <section class="hero" aria-labelledby="title">
+        <div class="wrap intro">
+          <div class="specimen" aria-hidden="true">
+            <div class="draft">
+              <div class="glyph"><i data-icon="layers"></i></div>
+              <div class="glyph selected">
+                <i data-icon="pen-tool"></i>
+                <span class="handle"></span>
+                <span class="handle"></span>
+                <span class="measure">24 × 24</span>
+                <svg class="cursor" viewBox="0 0 36 40" fill="#17171e" stroke="white" stroke-width="2.5" stroke-linejoin="round">
+                  <path d="M3 3l29 17-13 3-7 12Z"/>
+                </svg>
+              </div>
+              <div class="glyph"><i data-icon="command"></i></div>
+            </div>
+          </div>
+          <div class="title-line">
+            <h1 id="title">Lino Icons</h1>
+            <span id="version"></span>
+          </div>
+          <p id="description"></p>
+          <div class="search" role="search">
+            <i data-icon="search"></i>
+            <input type="search" id="q" autocomplete="off" spellcheck="false" aria-controls="catalog" />
+            <button id="clear" hidden><i data-icon="x"></i></button>
+            <kbd>/</kbd>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap workspace" id="workspace">
+        <aside>
+          <div class="aside-title">
+            <h2 data-i="图标分类|Categories"></h2>
+            <button id="collapse" aria-controls="categories" aria-expanded="true"><i data-icon="panel-left"></i></button>
+          </div>
+          <nav id="categories"></nav>
+        </aside>
+        <section class="library">
+          <div class="toolbar">
+            <button id="expand" aria-controls="categories" aria-expanded="false"><i data-icon="panel-left"></i></button>
+            <div class="mobile-filter picker">
+              <i data-icon="grid"></i><select id="filter"></select><i data-icon="chevron-down"></i>
+            </div>
+            <button id="options" aria-controls="controls" aria-expanded="false"><i data-icon="sliders"></i><span data-i="样式|Style"></span></button>
+            <div id="controls">
+              <div class="slider">
+                <label for="size" data-i="尺寸|Size"></label>
+                <input type="range" id="size" min="16" max="48" value="24" />
+                <output for="size" id="sizeVal"></output>
+              </div>
+              <div class="slider">
+                <label for="stroke" data-i="描边|Stroke"></label>
+                <input type="range" id="stroke" min="1" max="3" step=".25" value="2" />
+                <output for="stroke" id="strokeVal"></output>
+              </div>
+              <div class="palette">
+                <label for="tint" data-i="颜色|Color"></label>
+                <div id="colors">
+                  <span class="custom"><input type="color" id="tint" value="#5551ed" /></span>
+                </div>
+              </div>
+              <button id="reset"><i data-icon="rotate-ccw"></i><span data-i="重置|Reset"></span></button>
+            </div>
+            <div class="sort picker">
+              <i data-icon="sort"></i>
+              <select id="sort">
+                <option value="default" data-i="推荐排序|Featured"></option>
+                <option value="az" data-i="名称排序|Name A–Z"></option>
+              </select>
+              <i data-icon="chevron-down"></i>
+            </div>
+            <div class="views" role="group">
+              <button data-view="grid"><i data-icon="grid"></i></button>
+              <button data-view="compact">
+                <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 4h0m8 0h0m8 0h0M4 12h0m8 0h0m8 0h0M4 20h0m8 0h0m8 0h0"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="results" role="status"><span id="count"></span></div>
+          <div id="catalog"></div>
+          <div id="empty" hidden>
+            <i data-icon="search"></i>
+            <h2></h2>
+            <p></p>
+            <button data-i="查看全部图标|Browse all icons"></button>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- ABOUT -->
+    <button id="up" hidden><i data-icon="arrow-up"></i></button>
+
+    <dialog id="detail" aria-labelledby="icon-name">
+      <div class="bar">
+        <h2 id="icon-name"></h2>
+        <button id="fav"><i data-icon="heart"></i></button>
+        <button data-close><i data-icon="x"></i></button>
+      </div>
+      <div id="preview"></div>
+      <div class="tabs" role="group"></div>
+      <pre><code id="snippet"></code></pre>
+      <footer>
+        <button id="download">
+          <i data-icon="download"></i><span data-i="下载 SVG|Download SVG"></span>
+        </button>
+        <button id="copy" class="primary">
+          <i data-icon="copy"></i><span aria-live="polite" data-i="复制代码|Copy code"></span>
+        </button>
+      </footer>
+      <div id="sun-story" hidden>
+        <i data-icon="sun"></i>
+        <span data-i="我曾经把自己的圆借给了 Lino。|I once lent my circle to Lino."></span>
+        <a href="#about"><span data-i="了解这个故事|Read the story"></span><i data-icon="arrow-up-right"></i></a>
+      </div>
+    </dialog>
+    <dialog id="help" aria-labelledby="help-title">
+      <div class="bar">
+        <h2 id="help-title" data-i="使用指南|Quick start"></h2>
+        <button data-close><i data-icon="x"></i></button>
+      </div>
+      <div id="helpText"></div>
+    </dialog>
+    <dialog id="spec" aria-labelledby="spec-title">
+      <div class="bar">
+        <h2 id="spec-title" data-i="设计规范|Design guidelines"></h2>
+        <button data-close><i data-icon="x"></i></button>
+      </div>
+      <div class="samples"><i data-icon="layers"></i><i data-icon="pen-tool"></i><i data-icon="command"></i></div>
+      <h3 data-i="24 × 24 网格|24 × 24 grid"></h3>
+      <p data-i="将主体置于中央 20 × 20 区域。图形中心线与画布边缘至少相距 1.5 个单位，给加粗描边留出空间。|Center the drawing in the inner 20 × 20 area. Keep centerlines at least 1.5 units from the edges to allow for wider strokes."></p>
+      <h3 data-i="圆头描边|Rounded strokes"></h3>
+      <p data-i="使用 2 单位描边和圆润的端点与转角。用留白区分细节，线条和实心圆点都使用 currentColor。|Use a 2-unit stroke with round caps and joins. Separate details with whitespace. Use currentColor for strokes and filled dots."></p>
+      <h3 data-i="小尺寸可读性|Legibility"></h3>
+      <p data-i="在浅色和深色背景下，分别检查 16、24 和 48 px 的轮廓、重心和线条衔接。|Check the silhouette, balance and joins at 16, 24 and 48 px on both light and dark backgrounds."></p>
+    </dialog>
+
+    <script>
+      const library = /* LIBRARY */;
+      /* SCRIPT */
+    </script>
+  </body>
+</html>

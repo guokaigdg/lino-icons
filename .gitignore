@@ -1,0 +1,11 @@
+node_modules/
+dist/
+site/
+*.tgz
+*.log
+.DS_Store
+.env*
+.npmrc
+
+lino-icons-*.zip
+*-icons-*-source.zip
