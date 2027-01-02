@@ -26,4 +26,6 @@ Please write English commit subjects. Include light and dark previews when propo
 
 Run `npm pack` for a local tarball. Test it in a consuming project and review its file list before release. Update package metadata, README paths and change notes for the chosen version. Check the registry name and repository owner before the first public release.
 
-To host the explorer on GitHub Pages, select GitHub Actions as the Pages source in repository settings. Run **Publish gallery** from the Actions tab on the main branch. Publishing the gallery and publishing the npm package are separate actions.
+Select **GitHub Actions** as the Pages source in the repository settings. Pushing to `main` starts **Publish gallery** automatically. To publish manually, open **Actions → Publish gallery → Run workflow** and select `main`.
+
+Both paths run the same checks on Node.js 22 and 24, including the browser tests and a dry run of `npm pack`. Once both jobs pass, GitHub Pages deploys the `site/` directory built by the Node.js 24 job. Pull requests and pushes to other branches or tags run checks only. Publishing the npm package remains a separate step.

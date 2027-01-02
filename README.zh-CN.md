@@ -223,6 +223,6 @@ const svg = renderSvg(Sun, { size: 32, title: '白天' });
 
 绘制新图标时，用[太阳](./icons/interface/sun.svg)、[月亮](./icons/interface/moon.svg)和[显示器](./icons/interface/monitor.svg)校准比例和留白，保持线条端点和转角圆润。
 
-运行 `npm test` 构建图标库、检查类型并测试图标。[贡献指南](./CONTRIBUTING.md)介绍了绘制规范、浏览器测试和 GitHub Pages 手动部署流程。Pages 工作流只发布图标预览页。
+运行 `npm test` 构建图标库、检查类型并测试图标。[贡献指南](./CONTRIBUTING.md)介绍了绘制规范、浏览器测试和手动部署流程。推送到 `main` 分支后，所有检查通过即自动将图标预览页发布到 GitHub Pages。
 
 图标和代码均采用 [MIT 许可证](./LICENSE)。

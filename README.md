@@ -223,6 +223,6 @@ Run `npm run preview` and open [About Lino](http://127.0.0.1:4173/#about) to wat
 
 Use [sun](./icons/interface/sun.svg), [moon](./icons/interface/moon.svg) and [monitor](./icons/interface/monitor.svg) as references for proportions and spacing. Keep stroke caps and joins round.
 
-Run `npm test` to build the library, check types and test the icons. The [contribution guide](./CONTRIBUTING.md) covers the drawing grid, browser tests and manual GitHub Pages deployment. The Pages workflow publishes only the gallery.
+Run `npm test` to build the library, check types and test the icons. The [contribution guide](./CONTRIBUTING.md) covers the drawing grid, browser tests and manual deployment. Pushes to `main` automatically publish the gallery to GitHub Pages after all checks pass.
 
 The icons and code are available under the [MIT license](./LICENSE).
