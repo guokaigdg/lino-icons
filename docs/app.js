@@ -404,7 +404,7 @@ $('#design').onclick = () => $('#spec').showModal();
 $('#version').textContent = 'v' + version;
 
 // Trace the displayed arc in SVG coordinates so the circle lands on the same baseline at any size.
-$('#story-sun').innerHTML = byName.get('sun').body;
+$('#story-sun').insertAdjacentHTML('beforeend', byName.get('sun').body);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 function stopStory() {
   $('.wordmark').getAnimations({ subtree: true }).forEach((animation) => animation.cancel());
@@ -437,8 +437,10 @@ function playStory() {
     { delay: 3070, duration: 560, easing: 'ease-out', fill: 'backwards' },
   );
 }
-$('#replay').onclick = playStory;
-reducedMotion.addEventListener('change', stopStory);
+$$('#replay, .story-replay').forEach((el) => (el.onclick = playStory));
+reducedMotion.addEventListener('change', (event) => {
+  if (event.matches) stopStory();
+});
 
 // A separate history entry keeps the story shareable, even in the single offline file.
 function updateActiveLinks() {
@@ -450,7 +452,7 @@ function updateActiveLinks() {
 function updateTitle() {
   document.title = story.hidden
     ? t('Lino Icons · 开源线性图标库|Lino Icons · Open-source line icons')
-    : t('关于 Lino · 我向太阳借了个「o」|About Lino · I borrowed an “o” from the sun');
+    : t('关于 Lino|About Lino') + ' · ' + $('#story-title').textContent;
 }
 let galleryScroll = 0;
 let returnFocus;

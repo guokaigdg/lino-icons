@@ -159,8 +159,23 @@ test('the bilingual sun story works offline, from the gallery and as a direct li
   assert.equal(await page.isVisible('#gallery'), false);
   assert.equal(await page.getAttribute('#about-link', 'aria-current'), 'page');
   assert.match(await page.innerText('#story blockquote'), /名字留下，圆还给太阳/);
+  const wordmark = page.locator('.wordmark');
+  const checkPlayback = async () => {
+    assert.ok(await page.locator('#borrowed').evaluate((el) => el.getAnimations().length > 0));
+    // Finish this run so it can't mask a missed click on the next control.
+    await wordmark.evaluate((svg) => {
+      for (const animation of svg.getAnimations({ subtree: true })) animation.finish();
+    });
+  };
+  await checkPlayback();
+  await page.click('#story-sun');
+  await checkPlayback();
+  const { width, height } = await wordmark.boundingBox();
+  // Click the hollow center of the final “o” in the 720 × 300 viewBox.
+  await wordmark.click({ position: { x: (603 / 720) * width, y: (171 / 300) * height } });
+  await checkPlayback();
   await page.click('#replay');
-  assert.ok(await page.locator('#borrowed').evaluate((el) => el.getAnimations().length > 0));
+  await checkPlayback();
   await page.click('#lang');
   assert.match(await page.title(), /^About Lino/);
   assert.match(await page.innerText('#story blockquote'), /Give the sun its circle back/);
@@ -179,8 +194,13 @@ test('the bilingual sun story works offline, from the gallery and as a direct li
   await page.reload();
   assert.equal(await page.isVisible('#story'), true);
   assert.equal(await page.isVisible('#replay'), false);
+  await wordmark.click();
   assert.equal(await page.evaluate(() => document.getAnimations().length), 0);
   assert.equal(await page.evaluate(() => document.body.scrollWidth), 360);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.press('#replay', 'Enter');
+  await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(resolve)));
+  await checkPlayback();
   await page.click('#back-to-icons');
   await page.waitForSelector('#gallery');
   assert.deepEqual(errors, []);

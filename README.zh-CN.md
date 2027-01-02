@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <strong>401 枚圆角线性图标</strong> · <a href="./icons">14 个分类</a><br>
+  <strong>413 枚圆角线性图标</strong> · <a href="./icons">14 个分类</a><br>
   24 × 24 网格 · 2 单位描边
 </p>
 
@@ -191,27 +191,29 @@ const svg = renderSvg(Sun, { size: 32, title: '白天' });
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./docs/readme-dark.svg#sun"><img src="./icons/interface/sun.svg" width="24" height="30" align="top" alt=""></picture> 名字的由来
 
 <details>
-<summary><strong>我向太阳借了个「o」</strong> · 展开读故事</summary>
+<summary><strong>向太阳借了个「o」</strong> · 展开读故事</summary>
 
-我最早画的三枚图标是一轮[太阳](./icons/interface/sun.svg)、一弯[月亮](./icons/interface/moon.svg)和一台[显示器](./icons/interface/monitor.svg)。那会儿还没想好图标库叫什么，就随手在画稿左上角写了个 **Line**。
+最早画的三枚图标，是一轮[太阳](./icons/interface/sun.svg)、一弯[月亮](./icons/interface/moon.svg)和一台[显示器](./icons/interface/monitor.svg)。那会儿还没想好图标库叫什么，就随手在画稿左上角写了个 **Line**。
 
-有天夜里，我还在跟太阳的八道光芒较劲，调长一点，又调短一点。盯着看了半天，忽然觉得中间那个圆特别像个小写的 **o**。
+有天夜里，太阳的八道光芒怎么画都不太满意。调长一点，又调短一点。盯着看了半天，忽然觉得中间那个圆特别像个小写的 **o**。
 
-我把它拖到左上角，换掉了 Line 末尾的 **e**。
+于是把它拖到左上角，换掉了 Line 末尾的 **e**。
 
 **Line → Lino**
 
-第二天早上，我重新打开画稿。新名字越看越喜欢，可那颗太阳只剩下八道光芒了。我就在旁边给自己留了句话。
+第二天早上再打开画稿，越看越喜欢这个新名字。可那颗太阳只剩下八道光芒了。于是，在旁边给自己留了句话。
 
-> “名字留下，圆还给太阳。”
+> **“名字留下，圆还给太阳。”**
 
-我把圆放回了原处，名字就这么定了。
+把圆放回原处，名字就这么定了。
 
-后来我又画了几百枚图标。偶尔拿不准一笔该怎么画，我就看看左上角的名字。**Lin** 来自 *line*，提醒我把线条画得利落些。那个借来的 **o**，提醒我把转角画得温柔些。
+后来又画了几百枚图标。偶尔拿不准一笔该怎么画，就看看左上角的名字。
 
-我早就把圆还给太阳了。可每次写下 Lino，我都会在最后把它再画一遍。
+**Lin** 来自 *line*，**o** 借自太阳。放在一起，恰好是个提醒。
 
-**线条利落，转角温柔。**
+**线条画得利落些，转角画得温柔些。**
+
+圆早就还给太阳了。可每次写下 Lino，我都会在最后把它再画一遍。
 
 运行 `npm run preview` 后，打开[关于 Lino](http://127.0.0.1:4173/#about)观看动画。也可以在图标库里点开 `sun`，读读太阳留下的话。
 

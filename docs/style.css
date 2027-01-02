@@ -619,6 +619,7 @@ footer .primary:hover { filter: brightness(1.08); }
   mask-image: radial-gradient(ellipse 590px 300px, black 10%, transparent);
 }
 .wordmark { width: min(92%, 720px); color: var(--ink); overflow: visible; }
+.story-replay { cursor: pointer; }
 .type-guides { color: var(--guide); }
 #story-sun { color: var(--sun-ink); }
 #borrowed { color: var(--accent); }
@@ -710,6 +711,7 @@ footer .primary:hover { filter: brightness(1.08); }
   .story-end { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .story-replay { pointer-events: none; cursor: default; }
   #replay { display: none; }
 }
 

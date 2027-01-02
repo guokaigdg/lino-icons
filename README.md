@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <strong>401 round line icons</strong> · <a href="./icons">14 categories</a><br>
+  <strong>413 round line icons</strong> · <a href="./icons">14 categories</a><br>
   24 × 24 grid · 2-unit strokes
 </p>
 
@@ -191,27 +191,29 @@ const svg = renderSvg(Sun, { size: 32, title: 'Daylight' });
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./docs/readme-dark.svg#sun"><img src="./icons/interface/sun.svg" width="24" height="30" align="top" alt=""></picture> Behind the name
 
 <details>
-<summary><strong>I borrowed an “o” from the sun</strong> · Read the story</summary>
+<summary><strong>Borrowing an “o” from the sun</strong> · Read the story</summary>
 
-The first three icons I drew were a [sun](./icons/interface/sun.svg), a crescent [moon](./icons/interface/moon.svg) and a [monitor](./icons/interface/monitor.svg). I didn’t have a name for the library yet, so I typed **Line** in the top left corner of the canvas.
+The first three icons were a [sun](./icons/interface/sun.svg), a crescent [moon](./icons/interface/moon.svg) and a [monitor](./icons/interface/monitor.svg). The library didn’t have a name yet, just the word **Line** scribbled in the top left corner of the canvas.
 
-One night I was fiddling with the sun’s eight rays, making them a little longer, then a little shorter. Somewhere along the way, I noticed that the circle in the middle looked just like a lowercase **o**.
+One night, the sun’s eight rays just didn’t look right. A little longer. A little shorter. After a while, the circle in the middle started to look a lot like a lowercase **o**.
 
-I dragged it up to the corner and dropped it in place of the **e** in Line.
+One quick drag to the top left corner, and the circle took the place of the **e** in Line.
 
 **Line → Lino**
 
-When I opened the file the next morning, the name was growing on me. The sun, though, was down to eight little rays. I left myself a note beside it.
+The next morning, the new name looked better with every glance. The sun, though, was down to eight rays. So beside it went a little note.
 
-> “Keep the name. Give the sun its circle back.”
+> **“Keep the name. Give the sun its circle back.”**
 
-So I put the circle back. And that’s how I settled on Lino.
+The circle went back where it belonged. The name stuck.
 
-I’ve drawn hundreds of icons since then. When I’m not quite sure about a stroke, I glance up at the name in the corner. **Lin**, from *line*, reminds me to keep the lines clean. That borrowed **o** reminds me to soften the corners.
+Hundreds of icons later, a glance at the name in that corner still helps when a stroke doesn’t feel quite right.
 
-I gave the sun its circle back a long time ago. But every time I write Lino, I draw it again.
+**Lin** comes from *line*. The **o** was borrowed from the sun. Together, they’re a little reminder.
 
-**Clean lines. Soft corners.**
+**Keep the lines crisp and the corners soft.**
+
+The sun got its circle back long ago. But every time I write Lino, that last stroke draws it all over again.
 
 Run `npm run preview` and open [About Lino](http://127.0.0.1:4173/#about) to watch the animation, or select `sun` in the gallery to read a note from the sun itself.
 
